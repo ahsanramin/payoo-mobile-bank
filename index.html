@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PAYOO - Next-Gen Smart MFS</title>
+    <link rel="icon" type="image/png" href="https://cdn-icons-png.flaticon.com/512/732/732200.png" />
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@4.12.10/dist/full.min.css" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="bg-base-100 text-base-content overflow-x-hidden">
+    <div id="navbar" class="navbar bg-base-100/80 backdrop-blur-lg sticky top-0 z-50 border-b border-base-300">
+        <div class="navbar-start">
+            <div class="dropdown">
+                <div tabindex="0" role="button" class="btn btn-ghost lg:hidden" id="mobile-menu-btn"><svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h8m-8 6h16" /></svg></div>
+                <ul tabindex="0"
+                    class="menu menu-sm dropdown-content mt-3 z-[1] p-2 shadow bg-base-100 rounded-box w-52 glass-dark">
+                    <li><a href="#featured">Featured</a></li>
+                    <li><a href="#experts">Experts</a></li>
+                    <li><a href="#pricing">Pricing</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+            <a class="btn btn-ghost text-xl px-4" href="index.html"><img src="https://dummyimage.com/200x80/4f46e5/ffffff.png&text=PAYOO" width="120" style="background:white;padding:5px;border-radius:10px;" alt="Logo"></a>
+        </div>
+        <div class="navbar-center hidden lg:flex">
+            <ul class="menu menu-horizontal px-1 text-base font-medium">
+                <li><a href="#featured">Features</a></li>
+                <li><a href="#experts">Experts</a></li>
+                <li><a href="#how">How It Works</a></li>
+                <li><a href="#testimonials">Reviews</a></li>
+                <li><a href="#pricing">Pricing</a></li>
+            </ul>
+        </div>
+        <div class="navbar-end gap-3"><label class="swap swap-rotate"><input type="checkbox" id="theme-toggle" /><svg class="swap-on fill-current w-6 h-6" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21.64,13a1,1,0,0,0-1.05-.14,8.05,8.05,0,0,1-3.37.73A8.15,8.15,0,0,1,9.44,6.63,8.05,8.05,0,0,1,10,3.24a1,1,0,0,0-.63-1.37,8.15,8.15,0,0,0-3.87.37A8.15,8.15,0,0,0,1.7,15.24,8.15,8.15,0,0,0,10,22.3a8.15,8.15,0,0,0,8.37-6.94,1,1,0,0,0-1.37-.63Z"/></svg><svg class="swap-off fill-current w-6 h-6" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12,2A10,10,0,1,0,22,12,10,10,0,0,0,12,2Zm0,18a8,8,0,1,1,8-8A8,8,0,0,1,12,20Z"/></svg></label>
+            <a
+                href="login.html" class="btn btn-gradient hidden md:inline-flex">Get Started <i class="fas fa-arrow-right ml-2"></i></a>
+        </div>
+    </div>
+
+    <div class="hero min-h-screen animated-bg text-white relative overflow-hidden">
+        <div class="absolute top-20 left-20 w-72 h-72 bg-pink-500 rounded-full mix-blend-multiply filter blur-3xl opacity-30 animate-float"></div>
+        <div class="absolute bottom-20 right-20 w-96 h-96 bg-purple-500 rounded-full mix-blend-multiply filter blur-3xl opacity-30 animate-float" style="animation-delay: -3s;"></div>
+        <div class="hero-content flex-col lg:flex-row-reverse gap-16 py-20">
+            <div class="relative z-10 max-w-md w-full">
+                <div class="absolute -inset-4 bg-gradient-to-r from-yellow-400 to-orange-500 rounded-3xl blur-2xl opacity-50"></div>
+                <div class="relative glass rounded-[2rem] p-8 shadow-2xl">
+                    <div class="flex justify-between items-center mb-6">
+                        <div class="flex items-center gap-2"><span class="w-3 h-3 rounded-full bg-red-500"></span><span class="w-3 h-3 rounded-full bg-yellow-500"></span><span class="w-3 h-3 rounded-full bg-green-500"></span></div><span class="text-sm opacity-70">9:41</span></div>
+                    <div class="flex justify-between items-center mb-8"><img src="https://dummyimage.com/80x40/4f46e5/ffffff.png&text=PAYOO" style="border-radius:5px;"><span class="text-2xl font-extrabold">$45,000</span></div>
+                    <div class="grid grid-cols-2 gap-4">
+                        <div class="bg-white/20 p-5 rounded-2xl shadow-lg hover:scale-105 transition-transform cursor-pointer">
+                            <div class="w-12 h-12 rounded-full bg-white/30 flex items-center justify-center mb-2"><i class="fas fa-plus-circle text-2xl text-white"></i></div><span class="font-semibold text-sm">Add Money</span></div>
+                        <div class="bg-white/20 p-5 rounded-2xl shadow-lg hover:scale-105 transition-transform cursor-pointer">
+                            <div class="w-12 h-12 rounded-full bg-white/30 flex items-center justify-center mb-2"><i class="fas fa-hand-holding-usd text-2xl text-white"></i></div><span class="font-semibold text-sm">Cashout</span></div>
+                        <div class="bg-white/20 p-5 rounded-2xl shadow-lg hover:scale-105 transition-transform cursor-pointer">
+                            <div class="w-12 h-12 rounded-full bg-white/30 flex items-center justify-center mb-2"><i class="fas fa-paper-plane text-2xl text-white"></i></div><span class="font-semibold text-sm">Transfer</span></div>
+                        <div class="bg-white/20 p-5 rounded-2xl shadow-lg hover:scale-105 transition-transform cursor-pointer">
+                            <div class="w-12 h-12 rounded-full bg-white/30 flex items-center justify-center mb-2"><i class="fas fa-gift text-2xl text-white"></i></div><span class="font-semibold text-sm">Bonus</span></div>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center lg:text-left max-w-2xl z-10">
+                <div class="badge badge-warning badge-lg mb-6 uppercase tracking-widest font-bold">Next Gen Fintech</div>
+                <h1 class="text-6xl lg:text-8xl font-black leading-tight mb-6">The Future of <span class="text-transparent bg-clip-text bg-gradient-to-r from-yellow-300 to-orange-500">Digital Banking</span></h1>
+                <p class="py-6 text-xl font-light opacity-90 max-w-lg mx-auto lg:mx-0">Experience lightning-fast transfers, secure cashouts, and effortless payments.</p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start"><a href="login.html" class="btn btn-warning btn-lg rounded-full px-10 shadow-xl hover:shadow-2xl hover:scale-105 transition-all">Start Free <i class="fas fa-rocket ml-2"></i></a><a href="#featured" class="btn btn-outline btn-lg rounded-full px-10 text-white hover:bg-white hover:text-black">Explore Features</a></div>
+                <div
+                    class="flex gap-8 justify-center lg:justify-start mt-12 opacity-90">
+                    <div class="text-center">
+                        <div class="text-3xl font-bold text-yellow-300">2M+</div>
+                        <div class="text-xs uppercase tracking-wider">Users</div>
+                    </div>
+                    <div class="text-center">
+                        <div class="text-3xl font-bold text-yellow-300">$50B+</div>
+                        <div class="text-xs uppercase tracking-wider">Processed</div>
+                    </div>
+                    <div class="text-center">
+                        <div class="text-3xl font-bold text-yellow-300">4.9★</div>
+                        <div class="text-xs uppercase tracking-wider">Rating</div>
+                    </div>
+            </div>
+        </div>
+    </div>
+    </div>
+
+    <section id="featured" class="py-24 px-4 bg-base-200">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-20 reveal">
+                <h2 class="text-5xl lg:text-6xl font-extrabold text-transparent bg-clip-text bg-gradient-to-r from-primary to-secondary">Ultimate Features</h2>
+                <p class="text-xl mt-6 opacity-80 max-w-2xl mx-auto">Engineered for speed, security, and simplicity.</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="card bg-base-100 shadow-xl hover:shadow-2xl hover:-translate-y-4 transition-all duration-300 reveal border border-base-300">
+                    <figure class="px-10 pt-10"><i class="fas fa-bolt text-6xl text-primary"></i></figure>
+                    <div class="card-body items-center text-center">
+                        <h2 class="card-title text-2xl font-bold">Instant Transfer</h2>
+                        <p>Send money to anyone in seconds with zero wait times.</p>
+                    </div>
+                </div>
+                <div class="card bg-base-100 shadow-xl hover:shadow-2xl hover:-translate-y-4 transition-all duration-300 reveal border border-base-300" style="transition-delay: 0.1s;">
+                    <figure class="px-10 pt-10"><i class="fas fa-lock text-6xl text-secondary"></i></figure>
+                    <div class="card-body items-center text-center">
+                        <h2 class="card-title text-2xl font-bold">Bank-Grade Security</h2>
+                        <p>256-bit encryption and PIN verification keep your money safe.</p>
+                    </div>
+                </div>
+                <div class="card bg-base-100 shadow-xl hover:shadow-2xl hover:-translate-y-4 transition-all duration-300 reveal border border-base-300" style="transition-delay: 0.2s;">
+                    <figure class="px-10 pt-10"><i class="fas fa-chart-line text-6xl text-accent"></i></figure>
+                    <div class="card-body items-center text-center">
+                        <h2 class="card-title text-2xl font-bold">Smart Analytics</h2>
+                        <p>Track spending habits with detailed, beautiful charts.</p>
+                    </div>
+                </div>
+                <div class="card bg-base-100 shadow-xl hover:shadow-2xl hover:-translate-y-4 transition-all duration-300 reveal border border-base-300" style="transition-delay: 0.3s;">
+                    <figure class="px-10 pt-10"><i class="fas fa-headset text-6xl text-warning"></i></figure>
+                    <div class="card-body items-center text-center">
+                        <h2 class="card-title text-2xl font-bold">24/7 Support</h2>
+                        <p>Dedicated experts ready to help you anytime, anywhere.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="experts" class="py-24 px-4 bg-base-100">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16 reveal">
+                <h2 class="text-4xl lg:text-5xl font-bold">Meet Our Top Experts</h2>
+                <p class="text-xl mt-4 opacity-80">The brilliant minds ensuring your platform is flawless.</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="card bg-gradient-to-b from-primary to-secondary text-primary-content shadow-xl hover:scale-105 transition-all reveal">
+                    <figure class="px-10 pt-10"><img src="https://i.pravatar.cc/300?img=12" alt="Expert" class="rounded-full h-32 w-32 border-4 border-white shadow-xl" /></figure>
+                    <div class="card-body items-center text-center">
+                        <h2 class="card-title text-2xl">Sarah Johnson</h2>
+                        <p class="text-sm opacity-80">Chief Security Officer</p>
+                    </div>
+                </div>
+                <div class="card bg-gradient-to-b from-accent to-success text-accent-content shadow-xl hover:scale-105 transition-all reveal" style="transition-delay: 0.1s;">
+                    <figure class="px-10 pt-10"><img src="https://i.pravatar.cc/300?img=33" alt="Expert" class="rounded-full h-32 w-32 border-4 border-white shadow-xl" /></figure>
+                    <div class="card-body items-center text-center">
+                        <h2 class="card-title text-2xl">David Chen</h2>
+                        <p class="text-sm opacity-80">Lead Systems Architect</p>
+                    </div>
+                </div>
+                <div class="card bg-gradient-to-b from-warning to-error text-warning-content shadow-xl hover:scale-105 transition-all reveal" style="transition-delay: 0.2s;">
+                    <figure class="px-10 pt-10"><img src="https://i.pravatar.cc/300?img=47" alt="Expert" class="rounded-full h-32 w-32 border-4 border-white shadow-xl" /></figure>
+                    <div class="card-body items-center text-center">
+                        <h2 class="card-title text-2xl">Emily Davis</h2>
+                        <p class="text-sm opacity-80">UX/UI Director</p>
+                    </div>
+                </div>
+                <div class="card bg-gradient-to-b from-info to-neutral text-neutral-content shadow-xl hover:scale-105 transition-all reveal" style="transition-delay: 0.3s;">
+                    <figure class="px-10 pt-10"><img src="https://i.pravatar.cc/300?img=8" alt="Expert" class="rounded-full h-32 w-32 border-4 border-white shadow-xl" /></figure>
+                    <div class="card-body items-center text-center">
+                        <h2 class="card-title text-2xl">Michael Brown</h2>
+                        <p class="text-sm opacity-80">Data Science Lead</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="how" class="py-24 px-4 bg-base-200">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+            <div class="reveal">
+                <h2 class="text-4xl lg:text-5xl font-bold mb-8">Categories of Services</h2>
+                <div class="grid grid-cols-2 gap-6">
+                    <div class="card bg-base-100 shadow-xl hover:scale-105 hover:bg-primary hover:text-primary-content transition-all border border-base-300 group">
+                        <div class="card-body items-center text-center p-8"><i class="fas fa-mobile-alt text-4xl text-primary group-hover:text-white mb-4"></i>
+                            <h3 class="font-bold text-xl">Mobile Recharge</h3>
+                        </div>
+                    </div>
+                    <div class="card bg-base-100 shadow-xl hover:scale-105 hover:bg-accent hover:text-accent-content transition-all border border-base-300 group">
+                        <div class="card-body items-center text-center p-8"><i class="fas fa-bolt text-4xl text-accent group-hover:text-white mb-4"></i>
+                            <h3 class="font-bold text-xl">Electricity Bill</h3>
+                        </div>
+                    </div>
+                    <div class="card bg-base-100 shadow-xl hover:scale-105 hover:bg-success hover:text-success-content transition-all border border-base-300 group">
+                        <div class="card-body items-center text-center p-8"><i class="fas fa-gas-pump text-4xl text-success group-hover:text-white mb-4"></i>
+                            <h3 class="font-bold text-xl">Gas Bill</h3>
+                        </div>
+                    </div>
+                    <div class="card bg-base-100 shadow-xl hover:scale-105 hover:bg-warning hover:text-warning-content transition-all border border-base-300 group">
+                        <div class="card-body items-center text-center p-8"><i class="fas fa-gift text-4xl text-warning group-hover:text-white mb-4"></i>
+                            <h3 class="font-bold text-xl">Bonuses</h3>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="reveal">
+                <h2 class="text-4xl lg:text-5xl font-bold mb-8">How It Works</h2>
+                <ul class="timeline timeline-vertical timeline-snap-icon max-md:timeline-compact">
+                    <li>
+                        <div class="timeline-middle"><i class="fas fa-user-plus text-primary text-2xl"></i></div>
+                        <div class="timeline-start md:text-end mb-10"><time class="font-mono italic text-primary">Step 1</time>
+                            <div class="text-lg font-black">Create Account</div>Simply sign up with your mobile number.</div>
+                        <hr class="bg-primary" />
+                    </li>
+                    <li>
+                        <hr class="bg-primary" />
+                        <div class="timeline-middle"><i class="fas fa-unlock-alt text-accent text-2xl"></i></div>
+                        <div class="timeline-end md:text-start mb-10"><time class="font-mono italic text-accent">Step 2</time>
+                            <div class="text-lg font-black">Secure Login</div>Use your 4-digit PIN for authentication.</div>
+                        <hr class="bg-accent" />
+                    </li>
+                    <li>
+                        <hr class="bg-accent" />
+                        <div class="timeline-middle"><i class="fas fa-money-bill-transfer text-success text-2xl"></i></div>
+                        <div class="timeline-start md:text-end mb-10"><time class="font-mono italic text-success">Step 3</time>
+                            <div class="text-lg font-black">Instant Transaction</div>Start sending, receiving, and paying effortlessly.</div>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 px-4 bg-base-100 relative overflow-hidden">
+        <div class="max-w-7xl mx-auto relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-20 items-center">
+                <div class="reveal">
+                    <h2 class="text-4xl lg:text-5xl font-bold mb-8">Why Clients Trust Us</h2>
+                    <div class="space-y-6">
+                        <div class="flex items-start gap-5 p-4 rounded-2xl bg-base-200 hover:bg-primary hover:text-primary-content transition-all"><i class="fas fa-check-circle text-3xl text-success"></i>
+                            <div>
+                                <h3 class="text-xl font-bold">Transparent Fees</h3>
+                                <p class="opacity-80">No hidden charges. What you see is what you get.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-5 p-4 rounded-2xl bg-base-200 hover:bg-secondary hover:text-secondary-content transition-all"><i class="fas fa-headset text-3xl text-secondary"></i>
+                            <div>
+                                <h3 class="text-xl font-bold">24/7 Support</h3>
+                                <p class="opacity-80">Our dedicated support team is always here for you.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-5 p-4 rounded-2xl bg-base-200 hover:bg-accent hover:text-accent-content transition-all"><i class="fas fa-rocket text-3xl text-accent"></i>
+                            <div>
+                                <h3 class="text-xl font-bold">Extremely Fast</h3>
+                                <p class="opacity-80">Execute transactions in under 1 second.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="card bg-gradient-to-br from-indigo-600 to-purple-600 text-white shadow-2xl reveal">
+                    <div class="card-body p-10">
+                        <h2 class="card-title text-4xl font-bold mb-10 text-center">Our Impact in Numbers</h2>
+                        <div class="grid grid-cols-2 gap-8 text-center">
+                            <div class="glass rounded-2xl p-6 hover:scale-105 transition-transform">
+                                <div class="stat-number counter" data-target="2">0</div><span class="text-2xl">M+</span>
+                                <p class="mt-2 font-semibold uppercase tracking-widest text-sm">Active Users</p>
+                            </div>
+                            <div class="glass rounded-2xl p-6 hover:scale-105 transition-transform">
+                                <div class="stat-number counter" data-target="50">0</div><span class="text-2xl">B+</span>
+                                <p class="mt-2 font-semibold uppercase tracking-widest text-sm">Transactions</p>
+                            </div>
+                            <div class="glass rounded-2xl p-6 hover:scale-105 transition-transform">
+                                <div class="stat-number counter" data-target="150">0</div><span class="text-2xl">+</span>
+                                <p class="mt-2 font-semibold uppercase tracking-widest text-sm">Countries</p>
+                            </div>
+                            <div class="glass rounded-2xl p-6 hover:scale-105 transition-transform">
+                                <div class="stat-number counter" data-target="99">0</div><span class="text-2xl">.9%</span>
+                                <p class="mt-2 font-semibold uppercase tracking-widest text-sm">Uptime</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="testimonials" class="py-24 px-4 bg-base-200">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16 reveal">
+                <h2 class="text-5xl font-bold">What Our Clients Say</h2>
+                <p class="text-xl mt-4 opacity-80">Join thousands of satisfied users.</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="card bg-base-100 shadow-2xl border border-base-300 hover:shadow-3xl hover:-translate-y-2 transition-all reveal">
+                    <div class="card-body p-8">
+                        <div class="flex gap-1 text-warning mb-4"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                        <p class="text-lg italic">"PAYOO has completely revolutionized how I handle my business finances. The transfer feature is unmatched!"</p>
+                        <div class="mt-6 flex items-center gap-4"><img src="https://i.pravatar.cc/100?img=3" class="w-16 h-16 rounded-full border-4 border-primary" />
+                            <div>
+                                <h3 class="font-bold text-xl">John Doe</h3>
+                                <p class="text-sm opacity-70">CEO, TechStart</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="card bg-base-100 shadow-2xl border border-base-300 hover:shadow-3xl hover:-translate-y-2 transition-all reveal" style="transition-delay: 0.1s;">
+                    <div class="card-body p-8">
+                        <div class="flex gap-1 text-warning mb-4"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                        <p class="text-lg italic">"The cashout process is incredibly smooth. I never have to worry about my money."</p>
+                        <div class="mt-6 flex items-center gap-4"><img src="https://i.pravatar.cc/100?img=5" class="w-16 h-16 rounded-full border-4 border-secondary" />
+                            <div>
+                                <h3 class="font-bold text-xl">Jane Smith</h3>
+                                <p class="text-sm opacity-70">Freelancer</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="card bg-base-100 shadow-2xl border border-base-300 hover:shadow-3xl hover:-translate-y-2 transition-all reveal" style="transition-delay: 0.2s;">
+                    <div class="card-body p-8">
+                        <div class="flex gap-1 text-warning mb-4"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                        <p class="text-lg italic">"Paying bills used to be a hassle. Now with PAYOO, it takes me 2 clicks."</p>
+                        <div class="mt-6 flex items-center gap-4"><img src="https://i.pravatar.cc/100?img=11" class="w-16 h-16 rounded-full border-4 border-accent" />
+                            <div>
+                                <h3 class="font-bold text-xl">Mike Johnson</h3>
+                                <p class="text-sm opacity-70">Teacher</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 px-4 bg-base-100">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16 reveal">
+                <h2 class="text-5xl font-bold">Latest Tips & Articles</h2>
+                <p class="text-xl mt-4 opacity-80">Stay ahead of the curve.</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="card bg-base-100 shadow-xl hover:shadow-2xl hover:-translate-y-2 transition-all reveal group">
+                    <figure class="h-48 overflow-hidden"><img src="https://placehold.co/600x300/4f46e5/ffffff?text=Security" class="w-full group-hover:scale-110 transition-transform duration-500" /></figure>
+                    <div class="card-body">
+                        <div class="badge badge-primary badge-outline">Security</div>
+                        <h2 class="card-title text-2xl mt-2">5 Tips for Secure Banking</h2><a href="#" class="link link-primary font-semibold mt-2">Read More <i class="fas fa-arrow-right ml-1"></i></a></div>
+                </div>
+                <div class="card bg-base-100 shadow-xl hover:shadow-2xl hover:-translate-y-2 transition-all reveal group" style="transition-delay: 0.1s;">
+                    <figure class="h-48 overflow-hidden"><img src="https://placehold.co/600x300/ec4899/ffffff?text=Finance" class="w-full group-hover:scale-110 transition-transform duration-500" /></figure>
+                    <div class="card-body">
+                        <div class="badge badge-accent badge-outline">Finance</div>
+                        <h2 class="card-title text-2xl mt-2">Save Money with Cashout</h2><a href="#" class="link link-primary font-semibold mt-2">Read More <i class="fas fa-arrow-right ml-1"></i></a></div>
+                </div>
+                <div class="card bg-base-100 shadow-xl hover:shadow-2xl hover:-translate-y-2 transition-all reveal group" style="transition-delay: 0.2s;">
+                    <figure class="h-48 overflow-hidden"><img src="https://placehold.co/600x300/10b981/ffffff?text=Tech" class="w-full group-hover:scale-110 transition-transform duration-500" /></figure>
+                    <div class="card-body">
+                        <div class="badge badge-warning badge-outline">Tech</div>
+                        <h2 class="card-title text-2xl mt-2">Future of Mobile Payments</h2><a href="#" class="link link-primary font-semibold mt-2">Read More <i class="fas fa-arrow-right ml-1"></i></a></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="pricing" class="py-24 px-4 bg-base-200">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-20 reveal">
+                <h2 class="text-5xl font-bold">Choose Your Plan</h2>
+                <p class="text-xl mt-4 opacity-80">Scalable plans for everyone.</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-10 items-stretch">
+                <div class="card bg-base-100 shadow-xl border border-base-300 hover:scale-105 transition-all reveal">
+                    <div class="card-body items-center text-center p-10">
+                        <h3 class="card-title text-3xl">Basic</h3>
+                        <div class="text-6xl font-extrabold my-6">$0<span class="text-lg font-normal">/mo</span></div>
+                        <ul class="text-left space-y-3 text-lg">
+                            <li><i class="fas fa-check text-success mr-2"></i> 1 Account</li>
+                            <li><i class="fas fa-check text-success mr-2"></i> Standard Transfers</li>
+                            <li class="opacity-50"><i class="fas fa-times text-error mr-2"></i> Priority Support</li>
+                        </ul><a href="login.html" class="btn btn-outline btn-primary w-full mt-8">Get Started</a></div>
+                </div>
+                <div class="card bg-gradient-to-b from-primary to-secondary text-primary-content shadow-2xl scale-105 z-10 reveal">
+                    <div class="card-body items-center text-center p-10 border-4 border-white/20 rounded-box">
+                        <h3 class="card-title text-3xl">Premium <span class="badge badge-warning badge-lg">Popular</span></h3>
+                        <div class="text-6xl font-extrabold my-6">$19<span class="text-lg font-normal">/mo</span></div>
+                        <ul class="text-left space-y-3 text-lg">
+                            <li><i class="fas fa-check mr-2"></i> 5 Accounts</li>
+                            <li><i class="fas fa-check mr-2"></i> Instant Transfers</li>
+                            <li><i class="fas fa-check mr-2"></i> 24/7 Support</li>
+                        </ul><a href="login.html" class="btn btn-warning btn-lg w-full mt-8">Go Premium</a></div>
+                </div>
+                <div class="card bg-base-100 shadow-xl border border-base-300 hover:scale-105 transition-all reveal" style="transition-delay: 0.2s;">
+                    <div class="card-body items-center text-center p-10">
+                        <h3 class="card-title text-3xl">Enterprise</h3>
+                        <div class="text-6xl font-extrabold my-6">$99<span class="text-lg font-normal">/mo</span></div>
+                        <ul class="text-left space-y-3 text-lg">
+                            <li><i class="fas fa-check text-success mr-2"></i> Unlimited Accounts</li>
+                            <li><i class="fas fa-check text-success mr-2"></i> Advanced Analytics</li>
+                            <li><i class="fas fa-check text-success mr-2"></i> Dedicated Manager</li>
+                        </ul><a href="login.html" class="btn btn-outline btn-primary w-full mt-8">Contact Sales</a></div>
+                </div>
+            </div>
+            <div class="mt-24 text-center reveal">
+                <h2 class="text-5xl font-bold mb-12">Meet the Admin</h2>
+                <div class="card bg-gradient-to-r from-slate-800 to-slate-900 text-white shadow-2xl max-w-4xl mx-auto border border-slate-700 overflow-hidden">
+                    <div class="grid grid-cols-1 md:grid-cols-3">
+                        <div class="flex items-center justify-center p-10 bg-gradient-to-b from-indigo-500 to-purple-600">
+                            <div class="avatar avatar-ring avatar-ring-warning">
+                                <div class="w-48 rounded-full border-8 border-white/20"><img src="https://i.pravatar.cc/300?img=13" alt="Admin" /></div>
+                            </div>
+                        </div>
+                        <div class="col-span-2 p-10 text-left">
+                            <h3 class="card-title text-4xl mb-4">Tech Visionary</h3>
+                            <p class="text-indigo-300 font-semibold mb-4">Founder & CEO, PAYOO</p>
+                            <p class="text-lg opacity-90 mb-8">"My mission is to make financial technology accessible to everyone."</p>
+                            <div class="flex gap-6 text-3xl text-indigo-300"><a href="#" class="hover:text-white transition-colors"><i class="fab fa-linkedin"></i></a><a href="#" class="hover:text-white transition-colors"><i class="fab fa-twitter"></i></a>
+                                <a href="#" class="hover:text-white transition-colors"><i class="fab fa-facebook"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="py-24 px-4 bg-base-100">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+            <div class="reveal">
+                <h2 class="text-5xl lg:text-6xl font-bold mb-8">Contact <span class="gradient-text">Us</span></h2>
+                <p class="text-xl opacity-80 mb-10">We'd love to hear from you.</p>
+                <form class="space-y-6 bg-base-200 p-8 rounded-3xl shadow-xl border border-base-300">
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6"><input type="text" placeholder="First Name" class="input input-bordered input-lg w-full bg-base-100" /><input type="text" placeholder="Last Name" class="input input-bordered input-lg w-full bg-base-100" /></div><input type="email"
+                        placeholder="Email Address" class="input input-bordered input-lg w-full bg-base-100" /><input type="text" placeholder="Subject" class="input input-bordered input-lg w-full bg-base-100" /><textarea class="textarea textarea-bordered textarea-lg w-full bg-base-100"
+                        rows="6" placeholder="Your Message"></textarea><button class="btn btn-primary btn-lg w-full lg:w-auto px-16 btn-gradient">Send Message <i class="fas fa-paper-plane ml-2"></i></button></form>
+            </div>
+            <div class="reveal">
+                <div class="card bg-gradient-to-r from-indigo-600 via-purple-600 to-pink-500 text-white shadow-2xl relative overflow-hidden">
+                    <div class="absolute top-10 right-10 w-40 h-40 bg-white/10 rounded-full blur-xl"></div>
+                    <div class="absolute -top-10 -left-10 w-40 h-40 bg-white/10 rounded-full blur-xl"></div>
+                    <div class="card-body items-center text-center p-12"><i class="fas fa-rocket text-8xl mb-6 animate-float"></i>
+                        <h2 class="card-title text-5xl font-black mb-6">Ready to Start?</h2>
+                        <p class="text-xl mb-10 opacity-90 max-w-md">Join 2 million+ users who trust PAYOO. Sign up today and receive a <span class="text-yellow-300 font-bold">$50 bonus!</span></p><a href="login.html" class="btn btn-warning btn-lg rounded-full px-12 shadow-2xl text-black hover:scale-105 transition-transform">Create Free Account</a></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer p-12 bg-base-200 text-base-content border-t border-base-300">
+        <aside class="max-w-sm"><img src="https://dummyimage.com/200x80/4f46e5/ffffff.png&text=PAYOO" width="150" style="padding:6px;border-radius:10px;" alt="Logo">
+            <p class="mt-4 text-lg opacity-80">Providing reliable, secure, and innovative financial services since 2024.</p>
+        </aside>
+        <nav>
+            <h6 class="footer-title text-lg uppercase tracking-widest">Services</h6><a class="link link-hover text-base">Add Money</a><a class="link link-hover text-base">Cashout</a><a class="link link-hover text-base">Pay Bill</a><a class="link link-hover text-base">Transfer</a></nav>
+        <nav>
+            <h6 class="footer-title text-lg uppercase tracking-widest">Company</h6><a class="link link-hover text-base">About us</a><a class="link link-hover text-base">Contact</a><a class="link link-hover text-base">Careers</a></nav>
+        <nav>
+            <h6 class="footer-title text-lg uppercase tracking-widest">Legal</h6><a class="link link-hover text-base">Terms of use</a><a class="link link-hover text-base">Privacy policy</a><a class="link link-hover text-base">Cookie policy</a></nav>
+    </footer>
+    <button id="scroll-top" class="btn btn-primary btn-circle"><i class="fas fa-chevron-up"></i></button>
+    <script src="script.js"></script>
+</body>
+
+</html>
