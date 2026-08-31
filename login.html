@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - PAYOO</title>
+    <link rel="icon" type="image/png" href="https://cdn-icons-png.flaticon.com/512/732/732200.png" />
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@4.12.10/dist/full.min.css" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="animated-bg min-h-screen flex items-center justify-center p-4 text-white">
+    <div class="card w-full max-w-md glass shadow-2xl rounded-3xl text-white">
+        <div class="card-body p-10">
+            <div class="flex justify-center mb-6"><img src="https://dummyimage.com/200x80/4f46e5/ffffff.png&text=PAYOO" width="200" style="padding:10px;border-radius:10px;" alt="Logo"></div>
+            <h2 class="text-center text-3xl font-bold mb-8">Welcome Back</h2>
+            <form onsubmit="handleLogin(event)">
+                <div class="form-control"><label class="label"><span class="label-text text-white font-semibold">Mobile Number</span></label><input id="mobile" type="text" placeholder="Enter your number" class="input input-bordered bg-white/10 border-white/20 text-white placeholder-gray-300"
+                        required /></div>
+                <div class="form-control mt-4"><label class="label"><span class="label-text text-white font-semibold">4 Digit PIN</span></label><input id="pin" type="password" placeholder="Enter 4 Digit PIN" class="input input-bordered bg-white/10 border-white/20 text-white placeholder-gray-300"
+                        required /></div><button type="submit" class="btn btn-warning w-full mt-8 text-black font-bold">Login</button></form>
+        </div>
+    </div>
+    <div id="toast-container" class="fixed top-20 right-6 z-50 space-y-2"></div>
+    <script src="script.js"></script>
+</body>
+
+</html>
