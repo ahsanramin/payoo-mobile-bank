@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cashout - PAYOO</title>
+    <link rel="icon" type="image/png" href="https://cdn-icons-png.flaticon.com/512/732/732200.png" />
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@4.12.10/dist/full.min.css" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="bg-base-100">
+    <div class="navbar bg-base-100 shadow-lg sticky top-0 z-50">
+        <div class="navbar-start"><img src="https://dummyimage.com/100x40/4f46e5/ffffff.png&text=PAYOO" width="100" style="padding:5px;border-radius:10px;"><span class="ml-4 font-bold text-primary">$<span id="balance">45,000</span></span>
+        </div>
+        <div class="navbar-end"><a href="login.html" class="btn btn-outline btn-error btn-sm">Log Out</a></div>
+    </div>
+    <div id="toast-container" class="fixed top-20 right-6 z-50 space-y-2"></div>
+    <div class="max-w-lg mx-auto p-6">
+        <h2 class="text-2xl font-bold">Welcome to <span class="gradient-text">Payoo</span></h2>
+        <p class="opacity-70 text-sm mt-2 mb-8">Cashout charge is low and manageable.</p>
+        <div class="grid grid-cols-3 gap-4 mb-8">
+            <a href="add-money.html" class="card bg-base-200 border border-transparent card-3d">
+                <div class="card-body items-center p-4"><i class="fas fa-wallet text-primary"></i><span class="text-xs">Add Money</span></div>
+            </a>
+            <a href="cashout.html" class="card bg-base-200 border-2 border-primary shadow card-3d">
+                <div class="card-body items-center p-4"><i class="fas fa-hand-holding-usd text-accent"></i><span class="text-xs">Cashout</span></div>
+            </a>
+            <a href="transfer-money.html" class="card bg-base-200 border border-transparent card-3d">
+                <div class="card-body items-center p-4"><i class="fas fa-paper-plane text-success"></i><span class="text-xs">Transfer</span></div>
+            </a>
+        </div>
+        <form onsubmit="handleCashout(event)" class="bg-base-200 p-6 rounded-2xl shadow-xl border border-base-300">
+            <div class="flex justify-center mb-6"><img src="https://dummyimage.com/80x30/4f46e5/ffffff.png&text=PAYOO" style="padding:5px;border-radius:10px;" alt="Logo"></div>
+            <h3 class="text-xl font-bold mb-4 text-center">Cash Out</h3>
+            <div class="form-control mb-4"><label class="label"><span class="label-text">Agent Number</span></label><input type="text" placeholder="Enter 11 digit number" class="input input-bordered bg-base-100" /></div>
+            <div class="form-control mb-4"><label class="label"><span class="label-text">Amount</span></label><input id="cashout-amount" type="number" placeholder="Enter amount to withdraw" class="input input-bordered bg-base-100" /></div>
+            <div class="form-control mb-6"><label class="label"><span class="label-text">Pin Number</span></label><input id="cashout-pin" type="password" placeholder="Enter 4 digit pin (use 1234)" class="input input-bordered bg-base-100" /></div><button type="submit" class="btn btn-primary w-full btn-gradient">Withdraw Money</button></form>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
