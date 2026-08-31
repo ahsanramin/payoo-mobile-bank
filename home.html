@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home - PAYOO</title>
+    <link rel="icon" type="image/png" href="https://cdn-icons-png.flaticon.com/512/732/732200.png" />
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@4.12.10/dist/full.min.css" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="bg-base-100 min-h-screen">
+    <div class="navbar bg-base-100 shadow-lg sticky top-0 z-50">
+        <div class="navbar-start"><img src="https://dummyimage.com/100x40/4f46e5/ffffff.png&text=PAYOO" width="100" style="padding:5px;border-radius:10px;" alt="Logo">
+            <div class="ml-4">
+                <div class="text-2xl font-extrabold text-primary">$<span id="balance-home">45,000</span></div>
+                <div class="text-xs opacity-60">Available Balance</div>
+            </div>
+        </div>
+        <div class="navbar-end"><a href="login.html" class="btn btn-outline btn-error btn-sm rounded-lg"><i class="fas fa-sign-out-alt"></i> Log Out</a></div>
+    </div>
+    <div id="toast-container" class="fixed top-20 right-6 z-50 space-y-2"></div>
+    <div class="max-w-lg mx-auto p-6">
+        <div class="mt-6 reveal">
+            <div class="flex items-center gap-4 mb-4"><img src="https://dummyimage.com/60x30/4f46e5/ffffff.png&text=PAYOO" style="padding:2px;border-radius:5px;" alt="Logo">
+                <h1 class="text-3xl font-bold">Welcome to <span class="gradient-text">Payoo</span></h1>
+            </div>
+            <p class="mt-2 opacity-70">Enjoy easy and convenient financial services with us.</p>
+        </div>
+        <div class="grid grid-cols-3 gap-4 mt-10 reveal">
+            <a href="add-money.html" class="card bg-base-200 hover:bg-base-300 transition-all border border-transparent hover:border-primary shadow-sm card-3d">
+                <div class="card-body items-center p-4"><i class="fas fa-wallet text-2xl text-primary"></i><span class="text-sm font-semibold mt-2">Add Money</span></div>
+            </a>
+            <a href="cashout.html" class="card bg-base-200 hover:bg-base-300 transition-all border border-transparent hover:border-primary shadow-sm card-3d">
+                <div class="card-body items-center p-4"><i class="fas fa-hand-holding-usd text-2xl text-accent"></i><span class="text-sm font-semibold mt-2">Cashout</span></div>
+            </a>
+            <a href="transfer-money.html" class="card bg-base-200 hover:bg-base-300 transition-all border border-transparent hover:border-primary shadow-sm card-3d">
+                <div class="card-body items-center p-4"><i class="fas fa-paper-plane text-2xl text-success"></i><span class="text-sm font-semibold mt-2">Transfer Money</span></div>
+            </a>
+            <a href="get-bonus.html" class="card bg-base-200 hover:bg-base-300 transition-all border border-transparent hover:border-primary shadow-sm card-3d">
+                <div class="card-body items-center p-4"><i class="fas fa-gift text-2xl text-warning"></i><span class="text-sm font-semibold mt-2">Get Bonus</span></div>
+            </a>
+            <a href="pay-bill.html" class="card bg-base-200 hover:bg-base-300 transition-all border border-transparent hover:border-primary shadow-sm card-3d">
+                <div class="card-body items-center p-4"><i class="fas fa-file-invoice-dollar text-2xl text-error"></i><span class="text-sm font-semibold mt-2">Pay Bill</span></div>
+            </a>
+            <a href="transactions.html" class="card bg-base-200 hover:bg-base-300 transition-all border border-transparent hover:border-primary shadow-sm card-3d">
+                <div class="card-body items-center p-4"><i class="fas fa-exchange-alt text-2xl text-secondary"></i><span class="text-sm font-semibold mt-2">Transactions</span></div>
+            </a>
+        </div>
+        <div class="mt-10 reveal">
+            <div class="flex justify-between items-center mb-4">
+                <h2 class="text-xl font-bold">Latest Payment</h2><a href="transactions.html" class="text-sm text-primary">View All</a></div>
+            <div id="latest-payments-list" class="space-y-3"></div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
